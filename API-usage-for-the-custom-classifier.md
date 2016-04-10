@@ -1,5 +1,3 @@
-## API usage for the custom classifier
-
 **Your directory structure should look something like this. (Keep the following files after cloning the repo)**
 
 ```sh
