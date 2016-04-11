@@ -4,8 +4,6 @@
 
 #### Demo
 ```python
->>> from data import testing_data
->>>
 >>> import dill
 >>> 
 >>> # assuming that 'textblob_api.pickle' file is in the current directory
@@ -38,25 +36,4 @@
 >>> cl.classify(spam_text)
 'spam'
 >>>
->>> cl.accuracy(testing_data)
-0.9090909090909091
->>>
->>> cl.show_informative_features(15)
-Most Informative Features
-         contains(money) = True             spam : ham    =     19.7 : 1.0
-         contains(click) = True             spam : ham    =     19.0 : 1.0
-      contains(attached) = True              ham : spam   =     16.3 : 1.0
-       contains(meeting) = True              ham : spam   =     15.7 : 1.0
-          contains(2000) = True              ham : spam   =     15.0 : 1.0
-           contains(www) = True             spam : ham    =     12.3 : 1.0
-     contains(marketing) = True             spam : ham    =     11.7 : 1.0
-        contains(review) = True              ham : spam   =     11.0 : 1.0
-     contains(regarding) = True              ham : spam   =     10.3 : 1.0
-          contains(team) = True              ham : spam   =      9.0 : 1.0
-           contains(com) = True             spam : ham    =      9.0 : 1.0
-       contains(subject) = True             spam : ham    =      8.3 : 1.0
-  contains(professional) = True             spam : ham    =      8.3 : 1.0
-       contains(product) = True             spam : ham    =      7.7 : 1.0
-    contains(operations) = True              ham : spam   =      7.7 : 1.0
->>> 
 ```
