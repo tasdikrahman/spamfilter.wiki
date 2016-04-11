@@ -1,4 +1,8 @@
+#### Download the trained textblob pickle file
 
+[Download textblob_api.pickle](https://github.com/prodicus/spamfilter/releases/download/v0.0.3/textblob_api.pickle) in release [v0.0.3](https://github.com/prodicus/spamfilter/releases/tag/v0.0.3)
+
+#### Demo
 ```python
 >>> from data import testing_data
 >>>
